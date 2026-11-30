@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795943699479,
+  "lastUpdate": 1796034425450,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -10240,6 +10240,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.000002271193835162587",
             "extra": "mean: 23.537953081265595 usec\nrounds: 6458"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yabir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "Yabir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "id": "edd9e03c4508827342a013fd57018623572d6bca",
+          "message": "Merge branch 'bugfixes' into develop\n\nResolve merge conflicts in changelog, imports, Uphold importer, and\ntest_find_asset_with_no_api_oracles (keeping bugfixes' A_LINK\nUniswap-only oracle test). Update new bugfixes code and tests to\ndevelop's LOCATION_* constants and gas event auto-notes conventions.\n\nLLM-Model: google/gemini-4-neon-high\nHarness: Antigravity 2.36.0",
+          "timestamp": "2026-11-30T10:08:53Z",
+          "url": "https://github.com/rotki/rotki/commit/edd9e03c4508827342a013fd57018623572d6bca"
+        },
+        "date": 1796034425032,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 627.4239185433511,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000448219866966242",
+            "extra": "mean: 1.5938187411178624 msec\nrounds: 394"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 416.41906044146015,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000054358840002354245",
+            "extra": "mean: 2.401427059894582 msec\nrounds: 384"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 1249.5403557099362,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000027839731658409137",
+            "extra": "mean: 800.2942805571431 usec\nrounds: 1219"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 4869.9220199017645,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000275063656083329",
+            "extra": "mean: 205.34209704248445 usec\nrounds: 1319"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 24.802173831170123,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0010404886398066317",
+            "extra": "mean: 40.319046499998734 msec\nrounds: 16"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 56426.41240177216,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000021036748556799458",
+            "extra": "mean: 17.722197060477896 usec\nrounds: 6328"
           }
         ]
       }
