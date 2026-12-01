@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796034417961,
+  "lastUpdate": 1796147996210,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (develop)": [
@@ -23308,6 +23308,142 @@ window.BENCHMARK_DATA = {
             "value": 743.65,
             "unit": "ms",
             "extra": "min 739.72ms, stddev 2.57ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "committer": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "id": "be6f4cc55e747ac0d92bda9160f23067e4db44cb",
+          "message": "docs(packaging): list what windows signing needs\n\nThe prerequisites missed two things found while signing on a fresh\nWindows 10 machine: the YubiKey Smart Card Minidriver, and that the\nsigning has to happen at the console. Over SSH the YubiKey's\ncertificate never appears in the certificate store and signtool cannot\nshow its PIN dialog. Link the machine setup page on the docs site.\n\nLLM-Model: anthropic/claude-opus-5-5\nHarness: Claude Code 2.1.330",
+          "timestamp": "2026-12-01T16:57:13Z",
+          "url": "https://github.com/rotki/rotki/commit/be6f4cc55e747ac0d92bda9160f23067e4db44cb"
+        },
+        "date": 1796147995798,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 2254.7,
+            "unit": "ms",
+            "extra": "min 2200.32ms, stddev 1728.2ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 1095.03,
+            "unit": "ms",
+            "extra": "min 987.14ms, stddev 344.03ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 5.34,
+            "unit": "ms",
+            "extra": "min 4.77ms, stddev 0.27ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/asset_search",
+            "value": 34.21,
+            "unit": "ms",
+            "extra": "min 32.25ms, stddev 1.19ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 1.81,
+            "unit": "ms",
+            "extra": "min 1.75ms, stddev 0.1ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.53,
+            "unit": "ms",
+            "extra": "min 1.46ms, stddev 0.05ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 89.41,
+            "unit": "ms",
+            "extra": "min 87.03ms, stddev 1.65ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 59.34,
+            "unit": "ms",
+            "extra": "min 57.61ms, stddev 1.36ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 2263.5,
+            "unit": "ms",
+            "extra": "min 2147.42ms, stddev 93.2ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 1085.23,
+            "unit": "ms",
+            "extra": "min 1054.46ms, stddev 21.47ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 841.76,
+            "unit": "ms",
+            "extra": "min 840.2ms, stddev 6.37ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 843.98,
+            "unit": "ms",
+            "extra": "min 839.67ms, stddev 5.54ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 31.26,
+            "unit": "ms",
+            "extra": "min 27.47ms, stddev 2.57ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 824.83,
+            "unit": "ms",
+            "extra": "min 822.36ms, stddev 5.98ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/asset_search",
+            "value": 35.87,
+            "unit": "ms",
+            "extra": "min 33.66ms, stddev 1.74ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 1.91,
+            "unit": "ms",
+            "extra": "min 1.79ms, stddev 0.13ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.63,
+            "unit": "ms",
+            "extra": "min 1.44ms, stddev 0.12ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 691.15,
+            "unit": "ms",
+            "extra": "min 689.91ms, stddev 3.79ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 628.49,
+            "unit": "ms",
+            "extra": "min 617.81ms, stddev 76.12ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
