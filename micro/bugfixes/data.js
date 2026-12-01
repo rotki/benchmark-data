@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796034425450,
+  "lastUpdate": 1796148003316,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -10304,6 +10304,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0000021036748556799458",
             "extra": "mean: 17.722197060477896 usec\nrounds: 6328"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "committer": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "id": "be6f4cc55e747ac0d92bda9160f23067e4db44cb",
+          "message": "docs(packaging): list what windows signing needs\n\nThe prerequisites missed two things found while signing on a fresh\nWindows 10 machine: the YubiKey Smart Card Minidriver, and that the\nsigning has to happen at the console. Over SSH the YubiKey's\ncertificate never appears in the certificate store and signtool cannot\nshow its PIN dialog. Link the machine setup page on the docs site.\n\nLLM-Model: anthropic/claude-opus-5-5\nHarness: Claude Code 2.1.330",
+          "timestamp": "2026-12-01T16:57:13Z",
+          "url": "https://github.com/rotki/rotki/commit/be6f4cc55e747ac0d92bda9160f23067e4db44cb"
+        },
+        "date": 1796148002879,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 450.86296930563725,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00003199010927223611",
+            "extra": "mean: 2.2179688022284796 msec\nrounds: 359"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 308.18992076066087,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00003390630291088948",
+            "extra": "mean: 3.2447524485286334 msec\nrounds: 272"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 1005.6847004703777,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000010279418230707464",
+            "extra": "mean: 994.3474326817153 usec\nrounds: 973"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 2607.5221632463204,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0008153443173131907",
+            "extra": "mean: 383.50584861569007 usec\nrounds: 1156"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 18.070229259346235,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0026045100685214233",
+            "extra": "mean: 55.33964100000462 msec\nrounds: 11"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 42802.73603496793,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002239833919414662",
+            "extra": "mean: 23.3629924774679 usec\nrounds: 6115"
           }
         ]
       }
