@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796351316158,
+  "lastUpdate": 1796463763260,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (develop)": [
@@ -23716,6 +23716,142 @@ window.BENCHMARK_DATA = {
             "value": 715.55,
             "unit": "ms",
             "extra": "min 710.56ms, stddev 3.47ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "192463f147a287b721d962185b4163cf357a496e",
+          "message": "Merge pull request #13823 from kelsos/chore/bump-pysqlcipher3",
+          "timestamp": "2026-12-04T17:52:46Z",
+          "url": "https://github.com/rotki/rotki/commit/192463f147a287b721d962185b4163cf357a496e"
+        },
+        "date": 1796463762554,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1736.81,
+            "unit": "ms",
+            "extra": "min 1726.76ms, stddev 1304.83ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 878.24,
+            "unit": "ms",
+            "extra": "min 850.34ms, stddev 271.31ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 4.53,
+            "unit": "ms",
+            "extra": "min 4.41ms, stddev 0.28ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/asset_search",
+            "value": 27.02,
+            "unit": "ms",
+            "extra": "min 26.36ms, stddev 1.44ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 1.75,
+            "unit": "ms",
+            "extra": "min 1.59ms, stddev 0.12ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.5,
+            "unit": "ms",
+            "extra": "min 1.36ms, stddev 0.11ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 72.17,
+            "unit": "ms",
+            "extra": "min 71.53ms, stddev 4.86ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 45.97,
+            "unit": "ms",
+            "extra": "min 45.4ms, stddev 1.41ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1733.38,
+            "unit": "ms",
+            "extra": "min 1727.8ms, stddev 51.36ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 919.44,
+            "unit": "ms",
+            "extra": "min 903.77ms, stddev 13.03ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 693.71,
+            "unit": "ms",
+            "extra": "min 671.61ms, stddev 21.49ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 695.74,
+            "unit": "ms",
+            "extra": "min 672.9ms, stddev 13.34ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 19.11,
+            "unit": "ms",
+            "extra": "min 19.0ms, stddev 0.84ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 673.84,
+            "unit": "ms",
+            "extra": "min 666.56ms, stddev 6.26ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/asset_search",
+            "value": 27.76,
+            "unit": "ms",
+            "extra": "min 26.76ms, stddev 1.49ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 1.83,
+            "unit": "ms",
+            "extra": "min 1.68ms, stddev 0.09ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.57,
+            "unit": "ms",
+            "extra": "min 1.36ms, stddev 0.12ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 577.33,
+            "unit": "ms",
+            "extra": "min 575.04ms, stddev 14.91ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 504.63,
+            "unit": "ms",
+            "extra": "min 499.93ms, stddev 5.99ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
           }
         ]
       }
