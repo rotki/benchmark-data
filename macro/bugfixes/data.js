@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796463765883,
+  "lastUpdate": 1796548931972,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (bugfixes)": [
@@ -19672,6 +19672,142 @@ window.BENCHMARK_DATA = {
             "value": 720.35,
             "unit": "ms",
             "extra": "min 717.83ms, stddev 2.67ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "192463f147a287b721d962185b4163cf357a496e",
+          "message": "Merge pull request #13823 from kelsos/chore/bump-pysqlcipher3",
+          "timestamp": "2026-12-04T17:52:46Z",
+          "url": "https://github.com/rotki/rotki/commit/192463f147a287b721d962185b4163cf357a496e"
+        },
+        "date": 1796548931577,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1364.97,
+            "unit": "ms",
+            "extra": "min 1284.4ms, stddev 1364.32ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 825.8,
+            "unit": "ms",
+            "extra": "min 807.85ms, stddev 265.54ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 4.42,
+            "unit": "ms",
+            "extra": "min 3.89ms, stddev 0.54ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/asset_search",
+            "value": 27.68,
+            "unit": "ms",
+            "extra": "min 26.03ms, stddev 1.21ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 1.56,
+            "unit": "ms",
+            "extra": "min 1.38ms, stddev 0.21ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.19,
+            "unit": "ms",
+            "extra": "min 1.15ms, stddev 0.16ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 68.11,
+            "unit": "ms",
+            "extra": "min 65.82ms, stddev 1.69ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 47.14,
+            "unit": "ms",
+            "extra": "min 46.14ms, stddev 1.79ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1338.19,
+            "unit": "ms",
+            "extra": "min 1329.75ms, stddev 44.87ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 869.17,
+            "unit": "ms",
+            "extra": "min 799.22ms, stddev 141.05ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 625.12,
+            "unit": "ms",
+            "extra": "min 610.18ms, stddev 9.01ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 640.94,
+            "unit": "ms",
+            "extra": "min 593.16ms, stddev 29.2ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 678.24,
+            "unit": "ms",
+            "extra": "min 654.99ms, stddev 22.77ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 625.88,
+            "unit": "ms",
+            "extra": "min 604.28ms, stddev 11.59ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/asset_search",
+            "value": 26.66,
+            "unit": "ms",
+            "extra": "min 24.22ms, stddev 1.62ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 1.68,
+            "unit": "ms",
+            "extra": "min 1.44ms, stddev 0.28ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.27,
+            "unit": "ms",
+            "extra": "min 1.15ms, stddev 0.2ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 935.85,
+            "unit": "ms",
+            "extra": "min 899.44ms, stddev 36.33ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 487.61,
+            "unit": "ms",
+            "extra": "min 449.62ms, stddev 33.31ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
