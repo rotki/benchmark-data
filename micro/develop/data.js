@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796639173327,
+  "lastUpdate": 1796732265676,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (develop)": [
@@ -11156,6 +11156,98 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0001623784304548348",
             "extra": "mean: 13.945231224138768 msec\nrounds: 58"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "a74e6f0db8cfbbe8748f3a2df26365809c99def4",
+          "message": "Merge pull request #13829 from yabirgb/dust_negative_balance_threshold\n\nAdd configurable dust negative balance threshold",
+          "timestamp": "2026-12-08T11:35:39Z",
+          "url": "https://github.com/rotki/rotki/commit/a74e6f0db8cfbbe8748f3a2df26365809c99def4"
+        },
+        "date": 1796732265176,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 111.8566834368889,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00017848331404578363",
+            "extra": "mean: 8.940011175677437 msec\nrounds: 74"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 97.45291897763634,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00018315606162097104",
+            "extra": "mean: 10.261365287883082 msec\nrounds: 66"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 678.1587615565018,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000037035162906710264",
+            "extra": "mean: 1.4745809634676283 msec\nrounds: 657"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 2655.8540121480287,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00033315480005339035",
+            "extra": "mean: 376.52672000265926 usec\nrounds: 975"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 15.186172624349048,
+            "unit": "iter/sec",
+            "range": "stddev: 0.001988147978938814",
+            "extra": "mean: 65.84937658331569 msec\nrounds: 12"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 23928.19743372315,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000003877664636519564",
+            "extra": "mean: 41.79169796512345 usec\nrounds: 5506"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[fifo]",
+            "value": 11.94029405212763,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0015949998819178677",
+            "extra": "mean: 83.7500312500102 msec\nrounds: 12"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[lifo]",
+            "value": 12.036442158171667,
+            "unit": "iter/sec",
+            "range": "stddev: 0.001707094514041035",
+            "extra": "mean: 83.08102900000975 msec\nrounds: 13"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[hifo]",
+            "value": 11.53544633916835,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0012976978903652262",
+            "extra": "mean: 86.68932008330898 msec\nrounds: 12"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_events_db_deserialization",
+            "value": 58.48806152180996,
+            "unit": "iter/sec",
+            "range": "stddev: 0.003127533625384544",
+            "extra": "mean: 17.097506294119594 msec\nrounds: 51"
           }
         ]
       }
