@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796639175627,
+  "lastUpdate": 1796732268259,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -10688,6 +10688,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0000014855503147219488",
             "extra": "mean: 18.373311962129364 usec\nrounds: 6972"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "a74e6f0db8cfbbe8748f3a2df26365809c99def4",
+          "message": "Merge pull request #13829 from yabirgb/dust_negative_balance_threshold\n\nAdd configurable dust negative balance threshold",
+          "timestamp": "2026-12-08T11:35:39Z",
+          "url": "https://github.com/rotki/rotki/commit/a74e6f0db8cfbbe8748f3a2df26365809c99def4"
+        },
+        "date": 1796732267796,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 347.43739360762095,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00016347424162267896",
+            "extra": "mean: 2.8782163877540246 msec\nrounds: 294"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 237.7318450661924,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00025945470155850714",
+            "extra": "mean: 4.206420051640818 msec\nrounds: 213"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 714.4884411254308,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000782294007509707",
+            "extra": "mean: 1.3996027681355405 msec\nrounds: 703"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 2476.050334386552,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0003605581033668784",
+            "extra": "mean: 403.8690111070592 usec\nrounds: 990"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 13.647764041708356,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0009700896975176154",
+            "extra": "mean: 73.2720757000152 msec\nrounds: 10"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 28207.521792768013,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000003505395642785474",
+            "extra": "mean: 35.4515369108528 usec\nrounds: 6137"
           }
         ]
       }
