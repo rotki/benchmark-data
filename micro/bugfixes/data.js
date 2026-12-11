@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796918413660,
+  "lastUpdate": 1797008555022,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -10944,6 +10944,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.000003288215186289659",
             "extra": "mean: 27.533129193741495 usec\nrounds: 5991"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "2409ad965ff7afa4c6ac9d7334a4f0741a0b6a45",
+          "message": "Merge pull request #13862 from yabirgb/fix/evm-decoders-negative-amounts-and-crosscurve\n\nFix ParaSwap negative spend and CrossCurve bridge matching",
+          "timestamp": "2026-12-11T16:21:04Z",
+          "url": "https://github.com/rotki/rotki/commit/2409ad965ff7afa4c6ac9d7334a4f0741a0b6a45"
+        },
+        "date": 1797008554724,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 605.4587945773876,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00009964996446636739",
+            "extra": "mean: 1.6516400603248378 msec\nrounds: 431"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 415.4255658095901,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00006114115962869758",
+            "extra": "mean: 2.4071700980924917 msec\nrounds: 367"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 1256.9621172292345,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00018340792830865354",
+            "extra": "mean: 795.5689247058096 usec\nrounds: 1275"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 4898.748589668975,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00035137741599269325",
+            "extra": "mean: 204.13376634777933 usec\nrounds: 1254"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 25.076907623520032,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0014085862110677758",
+            "extra": "mean: 39.87732518749976 msec\nrounds: 16"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 55863.69540258582,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000001114124892135163",
+            "extra": "mean: 17.900713384487485 usec\nrounds: 7292"
           }
         ]
       }
