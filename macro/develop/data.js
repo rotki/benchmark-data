@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796822835968,
+  "lastUpdate": 1797091219359,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (develop)": [
@@ -24396,6 +24396,130 @@ window.BENCHMARK_DATA = {
             "value": 425.82,
             "unit": "ms",
             "extra": "min 419.05ms, stddev 4.32ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "70658ffe35ac33e72e6649d841de17e3b51651bc",
+          "message": "Merge pull request #13858 from kelsos/feat/nft-without-opensea\n\nfeat(evm): discover ERC721 transfers via tokennfttx",
+          "timestamp": "2026-12-11T18:46:05Z",
+          "url": "https://github.com/rotki/rotki/commit/70658ffe35ac33e72e6649d841de17e3b51651bc"
+        },
+        "date": 1797091218487,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1734.32,
+            "unit": "ms",
+            "extra": "min 1732.54ms, stddev 835.46ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 954.84,
+            "unit": "ms",
+            "extra": "min 947.62ms, stddev 348.89ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 5.05,
+            "unit": "ms",
+            "extra": "min 4.81ms, stddev 0.13ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 1.62,
+            "unit": "ms",
+            "extra": "min 1.58ms, stddev 0.11ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.43,
+            "unit": "ms",
+            "extra": "min 1.38ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 83.32,
+            "unit": "ms",
+            "extra": "min 83.1ms, stddev 0.5ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 52.54,
+            "unit": "ms",
+            "extra": "min 51.96ms, stddev 0.52ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1733.07,
+            "unit": "ms",
+            "extra": "min 1732.59ms, stddev 0.63ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 1018.81,
+            "unit": "ms",
+            "extra": "min 1013.48ms, stddev 3.07ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 782.56,
+            "unit": "ms",
+            "extra": "min 778.68ms, stddev 2.93ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 784.68,
+            "unit": "ms",
+            "extra": "min 781.32ms, stddev 2.04ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 19.78,
+            "unit": "ms",
+            "extra": "min 19.63ms, stddev 0.14ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 762.94,
+            "unit": "ms",
+            "extra": "min 761.38ms, stddev 1.78ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 1.75,
+            "unit": "ms",
+            "extra": "min 1.63ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.53,
+            "unit": "ms",
+            "extra": "min 1.38ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 656.95,
+            "unit": "ms",
+            "extra": "min 654.37ms, stddev 4.12ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 588.06,
+            "unit": "ms",
+            "extra": "min 586.07ms, stddev 2.13ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
