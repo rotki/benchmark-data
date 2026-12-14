@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797173840953,
+  "lastUpdate": 1797264972982,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (bugfixes)": [
@@ -20896,6 +20896,142 @@ window.BENCHMARK_DATA = {
             "value": 745.57,
             "unit": "ms",
             "extra": "min 741.21ms, stddev 3.47ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "committer": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "id": "8493362418b035d1874c06ff8934d4c95051afd3",
+          "message": "refactor(frontend): use the data table toolbar and status slots\n\n@rotki/ui-library 3.6.0 gives RuiDataTable toolbar and status slots\nthat render inside its outline, which is what TableFrame existed for.\nTables that TableFrame wrapped directly now take their controls in\n#toolbar, their failure strips and notices in #status, and outlined\nfor the framed look. Seven single-use table components forward a\ntoolbar slot, so their pages drop the frame too.\n\nTableFrame stays where its content is not one RuiDataTable it can\nreplace: the calendar grid, the bank balances body, ModuleSelector (a\nRuiTable), the P&L applied rules card whose table collapses under its\ntoolbar, and the frames around AssetBalances (shared by seven screens,\nswapped for a skeleton in LocationAssets and for the Binance savings\nview on the exchange page), AccountBalancesTable (shared, with a\ndetails drawer in the frame) and AccountingRuleTable (shared).\n\nSpecs whose table stubs did not render the new slots now do. AGENTS.md\nand the UI polish checklist describe the slots instead of TableFrame.\n\nLLM-Model: anthropic/claude-opus-5-5\nHarness: Claude Code 2.1.341",
+          "timestamp": "2026-12-11T14:10:17Z",
+          "url": "https://github.com/rotki/rotki/commit/8493362418b035d1874c06ff8934d4c95051afd3"
+        },
+        "date": 1797264972473,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1933.96,
+            "unit": "ms",
+            "extra": "min 1897.33ms, stddev 1650.18ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 1216.04,
+            "unit": "ms",
+            "extra": "min 1208.85ms, stddev 440.76ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 6.62,
+            "unit": "ms",
+            "extra": "min 6.42ms, stddev 0.19ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/asset_search",
+            "value": 41.77,
+            "unit": "ms",
+            "extra": "min 41.55ms, stddev 0.31ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 2.6,
+            "unit": "ms",
+            "extra": "min 2.48ms, stddev 0.16ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 2.14,
+            "unit": "ms",
+            "extra": "min 1.96ms, stddev 0.11ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 111,
+            "unit": "ms",
+            "extra": "min 107.63ms, stddev 5.07ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 71.89,
+            "unit": "ms",
+            "extra": "min 70.24ms, stddev 48.65ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1899.21,
+            "unit": "ms",
+            "extra": "min 1897.29ms, stddev 29.71ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 1279.84,
+            "unit": "ms",
+            "extra": "min 1272.35ms, stddev 10.65ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 1054.94,
+            "unit": "ms",
+            "extra": "min 1053.17ms, stddev 1.16ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 1051.21,
+            "unit": "ms",
+            "extra": "min 1049.79ms, stddev 4.87ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 1157.25,
+            "unit": "ms",
+            "extra": "min 1153.98ms, stddev 4.17ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 1041.29,
+            "unit": "ms",
+            "extra": "min 1039.69ms, stddev 1.74ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/asset_search",
+            "value": 41.57,
+            "unit": "ms",
+            "extra": "min 41.08ms, stddev 0.27ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 2.68,
+            "unit": "ms",
+            "extra": "min 2.46ms, stddev 0.14ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 2.18,
+            "unit": "ms",
+            "extra": "min 1.91ms, stddev 0.16ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 1592.1,
+            "unit": "ms",
+            "extra": "min 1588.89ms, stddev 2.24ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 752.06,
+            "unit": "ms",
+            "extra": "min 745.8ms, stddev 7.03ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
           }
         ]
       }
