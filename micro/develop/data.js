@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797173843327,
+  "lastUpdate": 1797264975115,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (develop)": [
@@ -11800,6 +11800,98 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0002728862219365917",
             "extra": "mean: 10.639091753621553 msec\nrounds: 69"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "committer": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "id": "8493362418b035d1874c06ff8934d4c95051afd3",
+          "message": "refactor(frontend): use the data table toolbar and status slots\n\n@rotki/ui-library 3.6.0 gives RuiDataTable toolbar and status slots\nthat render inside its outline, which is what TableFrame existed for.\nTables that TableFrame wrapped directly now take their controls in\n#toolbar, their failure strips and notices in #status, and outlined\nfor the framed look. Seven single-use table components forward a\ntoolbar slot, so their pages drop the frame too.\n\nTableFrame stays where its content is not one RuiDataTable it can\nreplace: the calendar grid, the bank balances body, ModuleSelector (a\nRuiTable), the P&L applied rules card whose table collapses under its\ntoolbar, and the frames around AssetBalances (shared by seven screens,\nswapped for a skeleton in LocationAssets and for the Binance savings\nview on the exchange page), AccountBalancesTable (shared, with a\ndetails drawer in the frame) and AccountingRuleTable (shared).\n\nSpecs whose table stubs did not render the new slots now do. AGENTS.md\nand the UI polish checklist describe the slots instead of TableFrame.\n\nLLM-Model: anthropic/claude-opus-5-5\nHarness: Claude Code 2.1.341",
+          "timestamp": "2026-12-11T14:10:17Z",
+          "url": "https://github.com/rotki/rotki/commit/8493362418b035d1874c06ff8934d4c95051afd3"
+        },
+        "date": 1797264974812,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 188.1604837817534,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0004356296329387792",
+            "extra": "mean: 5.3146121858397 msec\nrounds: 113"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 161.5700026645245,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00045942760220166076",
+            "extra": "mean: 6.189267707548088 msec\nrounds: 106"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 1301.8418887521482,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00004565028376546913",
+            "extra": "mean: 768.1424362205213 usec\nrounds: 1270"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 3490.562917853715,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0008913374667022872",
+            "extra": "mean: 286.48674254950316 usec\nrounds: 1208"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 23.562028923896523,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0022079590547837108",
+            "extra": "mean: 42.44116681249821 msec\nrounds: 16"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 46606.61770555581,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000026069924568772965",
+            "extra": "mean: 21.456180457411598 usec\nrounds: 7082"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[fifo]",
+            "value": 25.38212030049469,
+            "unit": "iter/sec",
+            "range": "stddev: 0.009888273250208942",
+            "extra": "mean: 39.39781185185346 msec\nrounds: 27"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[lifo]",
+            "value": 26.645373815545703,
+            "unit": "iter/sec",
+            "range": "stddev: 0.002370373804749893",
+            "extra": "mean: 37.52996699999646 msec\nrounds: 26"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[hifo]",
+            "value": 25.209756738614786,
+            "unit": "iter/sec",
+            "range": "stddev: 0.001198555560808076",
+            "extra": "mean: 39.66718165384993 msec\nrounds: 26"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_events_db_deserialization",
+            "value": 120.94234595869345,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00009031921295847963",
+            "extra": "mean: 8.268402535713497 msec\nrounds: 84"
           }
         ]
       }
