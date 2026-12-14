@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797173838241,
+  "lastUpdate": 1797264970496,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (develop)": [
@@ -24644,6 +24644,130 @@ window.BENCHMARK_DATA = {
             "value": 399.95,
             "unit": "ms",
             "extra": "min 390.95ms, stddev 8.21ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "committer": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "id": "8493362418b035d1874c06ff8934d4c95051afd3",
+          "message": "refactor(frontend): use the data table toolbar and status slots\n\n@rotki/ui-library 3.6.0 gives RuiDataTable toolbar and status slots\nthat render inside its outline, which is what TableFrame existed for.\nTables that TableFrame wrapped directly now take their controls in\n#toolbar, their failure strips and notices in #status, and outlined\nfor the framed look. Seven single-use table components forward a\ntoolbar slot, so their pages drop the frame too.\n\nTableFrame stays where its content is not one RuiDataTable it can\nreplace: the calendar grid, the bank balances body, ModuleSelector (a\nRuiTable), the P&L applied rules card whose table collapses under its\ntoolbar, and the frames around AssetBalances (shared by seven screens,\nswapped for a skeleton in LocationAssets and for the Binance savings\nview on the exchange page), AccountBalancesTable (shared, with a\ndetails drawer in the frame) and AccountingRuleTable (shared).\n\nSpecs whose table stubs did not render the new slots now do. AGENTS.md\nand the UI polish checklist describe the slots instead of TableFrame.\n\nLLM-Model: anthropic/claude-opus-5-5\nHarness: Claude Code 2.1.341",
+          "timestamp": "2026-12-11T14:10:17Z",
+          "url": "https://github.com/rotki/rotki/commit/8493362418b035d1874c06ff8934d4c95051afd3"
+        },
+        "date": 1797264970132,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1839.11,
+            "unit": "ms",
+            "extra": "min 1735.75ms, stddev 850.68ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 1124.5,
+            "unit": "ms",
+            "extra": "min 957.37ms, stddev 331.65ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 5.02,
+            "unit": "ms",
+            "extra": "min 4.92ms, stddev 0.1ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 1.75,
+            "unit": "ms",
+            "extra": "min 1.62ms, stddev 0.06ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.55,
+            "unit": "ms",
+            "extra": "min 1.39ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 85.23,
+            "unit": "ms",
+            "extra": "min 83.88ms, stddev 1.73ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 53.22,
+            "unit": "ms",
+            "extra": "min 52.8ms, stddev 2.3ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1784.93,
+            "unit": "ms",
+            "extra": "min 1734.29ms, stddev 26.99ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 1035.59,
+            "unit": "ms",
+            "extra": "min 1014.6ms, stddev 19.27ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 788.84,
+            "unit": "ms",
+            "extra": "min 787.01ms, stddev 3.78ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 791.79,
+            "unit": "ms",
+            "extra": "min 787.55ms, stddev 3.18ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 21.38,
+            "unit": "ms",
+            "extra": "min 20.27ms, stddev 0.85ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 772.46,
+            "unit": "ms",
+            "extra": "min 769.72ms, stddev 1.95ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 1.87,
+            "unit": "ms",
+            "extra": "min 1.69ms, stddev 0.12ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.56,
+            "unit": "ms",
+            "extra": "min 1.44ms, stddev 0.07ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 664.43,
+            "unit": "ms",
+            "extra": "min 661.54ms, stddev 2.68ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 629.19,
+            "unit": "ms",
+            "extra": "min 600.26ms, stddev 38.58ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
