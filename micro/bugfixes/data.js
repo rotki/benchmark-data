@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797173845849,
+  "lastUpdate": 1797264977157,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -11136,6 +11136,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.000005571189452701406",
             "extra": "mean: 37.43590050482181 usec\nrounds: 6734"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "committer": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "id": "8493362418b035d1874c06ff8934d4c95051afd3",
+          "message": "refactor(frontend): use the data table toolbar and status slots\n\n@rotki/ui-library 3.6.0 gives RuiDataTable toolbar and status slots\nthat render inside its outline, which is what TableFrame existed for.\nTables that TableFrame wrapped directly now take their controls in\n#toolbar, their failure strips and notices in #status, and outlined\nfor the framed look. Seven single-use table components forward a\ntoolbar slot, so their pages drop the frame too.\n\nTableFrame stays where its content is not one RuiDataTable it can\nreplace: the calendar grid, the bank balances body, ModuleSelector (a\nRuiTable), the P&L applied rules card whose table collapses under its\ntoolbar, and the frames around AssetBalances (shared by seven screens,\nswapped for a skeleton in LocationAssets and for the Binance savings\nview on the exchange page), AccountBalancesTable (shared, with a\ndetails drawer in the frame) and AccountingRuleTable (shared).\n\nSpecs whose table stubs did not render the new slots now do. AGENTS.md\nand the UI polish checklist describe the slots instead of TableFrame.\n\nLLM-Model: anthropic/claude-opus-5-5\nHarness: Claude Code 2.1.341",
+          "timestamp": "2026-12-11T14:10:17Z",
+          "url": "https://github.com/rotki/rotki/commit/8493362418b035d1874c06ff8934d4c95051afd3"
+        },
+        "date": 1797264976825,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 435.2301235039623,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00009754798813369923",
+            "extra": "mean: 2.297635080837634 msec\nrounds: 334"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 291.16187732010235,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0001160653872759312",
+            "extra": "mean: 3.434515566406393 msec\nrounds: 256"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 872.7219279199525,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000021147570671712305",
+            "extra": "mean: 1.1458403507557124 msec\nrounds: 861"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 2085.6534903010997,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0005704629475212225",
+            "extra": "mean: 479.46603050328986 usec\nrounds: 754"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 11.915018150649976,
+            "unit": "iter/sec",
+            "range": "stddev: 0.001763503795316592",
+            "extra": "mean: 83.92769422222399 msec\nrounds: 9"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 36547.99414022694,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000026316233376003687",
+            "extra": "mean: 27.36128270578164 usec\nrounds: 5840"
           }
         ]
       }
