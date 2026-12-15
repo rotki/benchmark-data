@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797264970496,
+  "lastUpdate": 1797367864639,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (develop)": [
@@ -24768,6 +24768,130 @@ window.BENCHMARK_DATA = {
             "value": 629.19,
             "unit": "ms",
             "extra": "min 600.26ms, stddev 38.58ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "00084cdc17fa77e06fb7932362a33cc4df1b52e0",
+          "message": "Merge pull request #13890 from kelsos/fix/cached-net-worth-disabled-chains\n\nfix(frontend): show partially cached net worth",
+          "timestamp": "2026-12-15T16:43:41Z",
+          "url": "https://github.com/rotki/rotki/commit/00084cdc17fa77e06fb7932362a33cc4df1b52e0"
+        },
+        "date": 1797367863530,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 2051.62,
+            "unit": "ms",
+            "extra": "min 2051.14ms, stddev 931.84ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 950.89,
+            "unit": "ms",
+            "extra": "min 943.97ms, stddev 387.92ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 5.03,
+            "unit": "ms",
+            "extra": "min 4.87ms, stddev 0.23ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 2.13,
+            "unit": "ms",
+            "extra": "min 2.08ms, stddev 0.09ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.83,
+            "unit": "ms",
+            "extra": "min 1.79ms, stddev 0.1ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 112,
+            "unit": "ms",
+            "extra": "min 111.0ms, stddev 1.01ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 65.29,
+            "unit": "ms",
+            "extra": "min 63.49ms, stddev 0.81ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 2054.62,
+            "unit": "ms",
+            "extra": "min 2049.37ms, stddev 18.12ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 1009.15,
+            "unit": "ms",
+            "extra": "min 1007.18ms, stddev 3.65ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 13.93,
+            "unit": "ms",
+            "extra": "min 13.75ms, stddev 0.78ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 14.39,
+            "unit": "ms",
+            "extra": "min 13.87ms, stddev 1.1ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 27.35,
+            "unit": "ms",
+            "extra": "min 25.58ms, stddev 1.07ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 44.53,
+            "unit": "ms",
+            "extra": "min 43.49ms, stddev 0.96ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 2.17,
+            "unit": "ms",
+            "extra": "min 2.13ms, stddev 0.09ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.84,
+            "unit": "ms",
+            "extra": "min 1.74ms, stddev 0.07ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 812.56,
+            "unit": "ms",
+            "extra": "min 807.57ms, stddev 3.76ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 367.12,
+            "unit": "ms",
+            "extra": "min 361.55ms, stddev 6.87ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz\", \"logical_cpus\": 4}"
           }
         ]
       }
