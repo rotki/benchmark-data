@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797425443421,
+  "lastUpdate": 1797493399689,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -11328,6 +11328,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0000036631213060258605",
             "extra": "mean: 36.56853875323613 usec\nrounds: 5303"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Konstantinos Paparas",
+            "username": "kelsos",
+            "email": "kelsos86@gmail.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "dfd2fe9ee6be5c7b4de3c539e5ecafb73950d260",
+          "message": "fix(frontend): name the issue of a highlight\n\nOpening the event of a data issue always said it was highlighted because\nthe balance went negative, also for a missing price, a missing cost\nbasis or an incomplete swap. The link now carries the kind of issue and\nthe chip names it. Negative balances keep their link and their text.\n\nLLM-Model: anthropic/claude-opus-5-5\nHarness: Claude Code 2.1.347",
+          "timestamp": "2026-12-16T16:45:38Z",
+          "url": "https://github.com/rotki/rotki/commit/dfd2fe9ee6be5c7b4de3c539e5ecafb73950d260"
+        },
+        "date": 1797493399276,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 337.54999394650076,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0001757108935452111",
+            "extra": "mean: 2.9625241236369058 msec\nrounds: 275"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 230.55606541512012,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00009457704493479719",
+            "extra": "mean: 4.337339805827632 msec\nrounds: 206"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 694.0231189636578,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00007321287905176942",
+            "extra": "mean: 1.4408741908961744 msec\nrounds: 681"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 2443.776865628495,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00028844136645226703",
+            "extra": "mean: 409.2026625118321 usec\nrounds: 1043"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 12.870469695308534,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0052552384539756",
+            "extra": "mean: 77.69724211110291 msec\nrounds: 9"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 27977.041599949673,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002838119225138844",
+            "extra": "mean: 35.74359341846205 usec\nrounds: 6503"
           }
         ]
       }
