@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797577481571,
+  "lastUpdate": 1797663093221,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (develop)": [
@@ -25264,6 +25264,130 @@ window.BENCHMARK_DATA = {
             "value": 425.01,
             "unit": "ms",
             "extra": "min 418.69ms, stddev 4.56ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "f7ea0be360a3872dd35c0f60ca20c68c5ffd9168",
+          "message": "fix: reuse duplicate Google Calendar matches\n\nWhen several legacy Google events exactly matched one local entry,\nsync treated them as ambiguous and created another copy. Link the\nlowest Google event ID regardless of listing order, using its ETag\nto patch only the private sync ID.\n\nExclude the remaining copies from one-to-one matching so another\nwallet cannot overwrite them. Cover both listing orders and groups\nwith a second local entry. The schema and sync API stay unchanged.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: codex-cli 0.178.0",
+          "timestamp": "2026-12-18T21:58:35Z",
+          "url": "https://github.com/rotki/rotki/commit/f7ea0be360a3872dd35c0f60ca20c68c5ffd9168"
+        },
+        "date": 1797663092551,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 2256.08,
+            "unit": "ms",
+            "extra": "min 2203.11ms, stddev 942.16ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 1052.29,
+            "unit": "ms",
+            "extra": "min 1050.98ms, stddev 461.88ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 4.93,
+            "unit": "ms",
+            "extra": "min 4.84ms, stddev 0.06ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 2.08,
+            "unit": "ms",
+            "extra": "min 1.94ms, stddev 0.09ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 2.04,
+            "unit": "ms",
+            "extra": "min 1.93ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 127.65,
+            "unit": "ms",
+            "extra": "min 125.07ms, stddev 1.22ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 59.68,
+            "unit": "ms",
+            "extra": "min 58.91ms, stddev 14.64ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 2236.12,
+            "unit": "ms",
+            "extra": "min 2203.89ms, stddev 26.16ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 1129.11,
+            "unit": "ms",
+            "extra": "min 1118.78ms, stddev 11.73ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 14.53,
+            "unit": "ms",
+            "extra": "min 13.45ms, stddev 0.86ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 15.43,
+            "unit": "ms",
+            "extra": "min 14.89ms, stddev 0.68ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 27.66,
+            "unit": "ms",
+            "extra": "min 25.75ms, stddev 2.65ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 49.57,
+            "unit": "ms",
+            "extra": "min 49.1ms, stddev 0.82ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 2.27,
+            "unit": "ms",
+            "extra": "min 2.19ms, stddev 0.07ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 2.16,
+            "unit": "ms",
+            "extra": "min 2.07ms, stddev 0.07ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 838.32,
+            "unit": "ms",
+            "extra": "min 834.61ms, stddev 2.65ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 422.47,
+            "unit": "ms",
+            "extra": "min 417.74ms, stddev 2.94ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
