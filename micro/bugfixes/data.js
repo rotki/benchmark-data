@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797577491545,
+  "lastUpdate": 1797663099560,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -11456,6 +11456,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0000016438679420915814",
             "extra": "mean: 24.168383479468304 usec\nrounds: 6840"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "f7ea0be360a3872dd35c0f60ca20c68c5ffd9168",
+          "message": "fix: reuse duplicate Google Calendar matches\n\nWhen several legacy Google events exactly matched one local entry,\nsync treated them as ambiguous and created another copy. Link the\nlowest Google event ID regardless of listing order, using its ETag\nto patch only the private sync ID.\n\nExclude the remaining copies from one-to-one matching so another\nwallet cannot overwrite them. Cover both listing orders and groups\nwith a second local entry. The schema and sync API stay unchanged.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: codex-cli 0.178.0",
+          "timestamp": "2026-12-18T21:58:35Z",
+          "url": "https://github.com/rotki/rotki/commit/f7ea0be360a3872dd35c0f60ca20c68c5ffd9168"
+        },
+        "date": 1797663099183,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 441.5880639591935,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00011538483812505764",
+            "extra": "mean: 2.264553962428678 msec\nrounds: 346"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 298.61329400043263,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00008569944130564118",
+            "extra": "mean: 3.3488127290091487 msec\nrounds: 262"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 876.8660779176873,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00004383229184908136",
+            "extra": "mean: 1.140425003524736 msec\nrounds: 851"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 2486.455830412429,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0005412130974467764",
+            "extra": "mean: 402.17887153625 usec\nrounds: 794"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 12.446542669700307,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0021332633715323937",
+            "extra": "mean: 80.34359633333248 msec\nrounds: 9"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 37280.63421630862,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000028080928675171326",
+            "extra": "mean: 26.823578005616234 usec\nrounds: 6038"
           }
         ]
       }
