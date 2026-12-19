@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797577484228,
+  "lastUpdate": 1797663095418,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (bugfixes)": [
@@ -21576,6 +21576,142 @@ window.BENCHMARK_DATA = {
             "value": 786.71,
             "unit": "ms",
             "extra": "min 782.74ms, stddev 2.76ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "f7ea0be360a3872dd35c0f60ca20c68c5ffd9168",
+          "message": "fix: reuse duplicate Google Calendar matches\n\nWhen several legacy Google events exactly matched one local entry,\nsync treated them as ambiguous and created another copy. Link the\nlowest Google event ID regardless of listing order, using its ETag\nto patch only the private sync ID.\n\nExclude the remaining copies from one-to-one matching so another\nwallet cannot overwrite them. Cover both listing orders and groups\nwith a second local entry. The schema and sync API stay unchanged.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: codex-cli 0.178.0",
+          "timestamp": "2026-12-18T21:58:35Z",
+          "url": "https://github.com/rotki/rotki/commit/f7ea0be360a3872dd35c0f60ca20c68c5ffd9168"
+        },
+        "date": 1797663095047,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1492.35,
+            "unit": "ms",
+            "extra": "min 1433.87ms, stddev 1346.2ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 902.02,
+            "unit": "ms",
+            "extra": "min 853.2ms, stddev 322.16ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 4.5,
+            "unit": "ms",
+            "extra": "min 4.43ms, stddev 0.11ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/asset_search",
+            "value": 31.72,
+            "unit": "ms",
+            "extra": "min 29.46ms, stddev 1.07ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 2.07,
+            "unit": "ms",
+            "extra": "min 1.65ms, stddev 0.21ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.35,
+            "unit": "ms",
+            "extra": "min 1.32ms, stddev 0.11ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 77.16,
+            "unit": "ms",
+            "extra": "min 73.29ms, stddev 2.09ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 49.09,
+            "unit": "ms",
+            "extra": "min 48.9ms, stddev 1.53ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1538.11,
+            "unit": "ms",
+            "extra": "min 1535.93ms, stddev 109.65ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 900.97,
+            "unit": "ms",
+            "extra": "min 890.01ms, stddev 57.48ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 649.65,
+            "unit": "ms",
+            "extra": "min 644.23ms, stddev 6.53ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 647.2,
+            "unit": "ms",
+            "extra": "min 637.8ms, stddev 7.06ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 711.87,
+            "unit": "ms",
+            "extra": "min 706.54ms, stddev 7.9ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 635.99,
+            "unit": "ms",
+            "extra": "min 633.29ms, stddev 7.86ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/asset_search",
+            "value": 32.65,
+            "unit": "ms",
+            "extra": "min 31.7ms, stddev 1.54ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 2.07,
+            "unit": "ms",
+            "extra": "min 1.69ms, stddev 0.24ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.51,
+            "unit": "ms",
+            "extra": "min 1.33ms, stddev 0.14ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 973.13,
+            "unit": "ms",
+            "extra": "min 967.51ms, stddev 4.97ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 496.45,
+            "unit": "ms",
+            "extra": "min 488.41ms, stddev 10.25ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
