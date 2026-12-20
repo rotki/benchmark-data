@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797663097584,
+  "lastUpdate": 1797750017709,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (develop)": [
@@ -12352,6 +12352,98 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.00021520576476749334",
             "extra": "mean: 8.41859536709722 msec\nrounds: 79"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "3fb09b99aa994ad329ec9a34a60de5239ee4be33",
+          "message": "fix: repair snapshot totals missing NFT values\n\nThe old snapshot checkbox could save a total without the NFTs that\nthe global setting later subtracted again. Restore the full net\nbalance during the v53 to v54 upgrade when the stored value matches\nthe balance without legacy NFTs and the locations confirm the full\namount. Match the editor's tolerance and keep decimal precision.\n\nLeave ambiguous snapshots for manual reconciliation. This data-only\nstep runs before the location conversion and needs no schema change.\nDatabases already on v54 do not rerun the upgrade.\n\nLLM-Model: openai/gpt-6\nHarness: codex-tui 0.178.0",
+          "timestamp": "2026-12-19T15:34:46Z",
+          "url": "https://github.com/rotki/rotki/commit/3fb09b99aa994ad329ec9a34a60de5239ee4be33"
+        },
+        "date": 1797750017190,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 205.81267846404052,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00019622035040168267",
+            "extra": "mean: 4.858787162496014 msec\nrounds: 160"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 189.34378013718907,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00006708586679851584",
+            "extra": "mean: 5.2813987302643355 msec\nrounds: 152"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 1795.129809124048,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00001826716113353452",
+            "extra": "mean: 557.0627789240267 usec\nrounds: 1746"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 2948.7132264997063,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0012673757502355614",
+            "extra": "mean: 339.13097788320977 usec\nrounds: 1040"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 11.67835422489058,
+            "unit": "iter/sec",
+            "range": "stddev: 0.044145692307124354",
+            "extra": "mean: 85.62850387502863 msec\nrounds: 8"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 50837.33627254811,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000019608685518059744",
+            "extra": "mean: 19.67058216108767 usec\nrounds: 7534"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[fifo]",
+            "value": 24.868288838421595,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0014726003064861428",
+            "extra": "mean: 40.21185399998236 msec\nrounds: 24"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[lifo]",
+            "value": 26.109727979091694,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0007914688173624819",
+            "extra": "mean: 38.29990112500544 msec\nrounds: 24"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[hifo]",
+            "value": 23.934589328363217,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0014636939512072788",
+            "extra": "mean: 41.7805372083393 msec\nrounds: 24"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_events_db_deserialization",
+            "value": 158.64445230440936,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00010162679946705944",
+            "extra": "mean: 6.303403525773375 msec\nrounds: 97"
           }
         ]
       }
