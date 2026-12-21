@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797750017709,
+  "lastUpdate": 1797839263943,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (develop)": [
@@ -12444,6 +12444,98 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.00010162679946705944",
             "extra": "mean: 6.303403525773375 msec\nrounds: 97"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "9ff15607e3ebce27c4798f5b776f34d50c759259",
+          "message": "test: use beaconcha.in v2 in validator error mock\n\nMatch the missing API key message returned by the v2 validators\nendpoint. Keep coverage of the friendly error shown when adding a\nvalidator without credentials. Runtime behavior is unchanged.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: codex-tui 0.178.0",
+          "timestamp": "2026-12-20T19:52:43Z",
+          "url": "https://github.com/rotki/rotki/commit/9ff15607e3ebce27c4798f5b776f34d50c759259"
+        },
+        "date": 1797839263495,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 191.87419153149577,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00009295801868723533",
+            "extra": "mean: 5.211748344153164 msec\nrounds: 154"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 174.76978913383655,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00020537692027885408",
+            "extra": "mean: 5.721812705479734 msec\nrounds: 146"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 1628.7536874902542,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000015160839743116784",
+            "extra": "mean: 613.966376672276 usec\nrounds: 1569"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 3139.1152790048855,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00009860953750778602",
+            "extra": "mean: 318.5610948053506 usec\nrounds: 770"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 14.974421143037366,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0030869783446225386",
+            "extra": "mean: 66.78054466666102 msec\nrounds: 12"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 42546.42265841421,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000002595433982007925",
+            "extra": "mean: 23.503738681593585 usec\nrounds: 6980"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[fifo]",
+            "value": 20.184622729084406,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0012041947592363019",
+            "extra": "mean: 49.542664900002364 msec\nrounds: 20"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[lifo]",
+            "value": 20.560339348205023,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0011572076281358788",
+            "extra": "mean: 48.637329523809775 msec\nrounds: 21"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[hifo]",
+            "value": 19.563790678475854,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0010569938464743522",
+            "extra": "mean: 51.11483845000464 msec\nrounds: 20"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_events_db_deserialization",
+            "value": 135.4176482122988,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0001186442755534086",
+            "extra": "mean: 7.384561858822615 msec\nrounds: 85"
           }
         ]
       }
