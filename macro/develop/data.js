@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797750012401,
+  "lastUpdate": 1797839258754,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (develop)": [
@@ -25512,6 +25512,130 @@ window.BENCHMARK_DATA = {
             "value": 412.64,
             "unit": "ms",
             "extra": "min 411.83ms, stddev 1.63ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "9ff15607e3ebce27c4798f5b776f34d50c759259",
+          "message": "test: use beaconcha.in v2 in validator error mock\n\nMatch the missing API key message returned by the v2 validators\nendpoint. Keep coverage of the friendly error shown when adding a\nvalidator without credentials. Runtime behavior is unchanged.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: codex-tui 0.178.0",
+          "timestamp": "2026-12-20T19:52:43Z",
+          "url": "https://github.com/rotki/rotki/commit/9ff15607e3ebce27c4798f5b776f34d50c759259"
+        },
+        "date": 1797839257514,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1369.63,
+            "unit": "ms",
+            "extra": "min 1368.75ms, stddev 631.94ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 685.04,
+            "unit": "ms",
+            "extra": "min 667.27ms, stddev 299.45ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 3.45,
+            "unit": "ms",
+            "extra": "min 3.32ms, stddev 0.07ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 1.54,
+            "unit": "ms",
+            "extra": "min 1.4ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.49,
+            "unit": "ms",
+            "extra": "min 1.34ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 69.77,
+            "unit": "ms",
+            "extra": "min 69.54ms, stddev 0.28ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 34.51,
+            "unit": "ms",
+            "extra": "min 33.92ms, stddev 0.59ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1369.15,
+            "unit": "ms",
+            "extra": "min 1319.28ms, stddev 121.61ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 735.37,
+            "unit": "ms",
+            "extra": "min 730.41ms, stddev 47.25ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 10.02,
+            "unit": "ms",
+            "extra": "min 9.56ms, stddev 0.58ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 10.38,
+            "unit": "ms",
+            "extra": "min 10.09ms, stddev 0.53ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 16.63,
+            "unit": "ms",
+            "extra": "min 16.41ms, stddev 0.21ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 26.38,
+            "unit": "ms",
+            "extra": "min 25.9ms, stddev 0.42ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 1.42,
+            "unit": "ms",
+            "extra": "min 1.4ms, stddev 0.1ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.35,
+            "unit": "ms",
+            "extra": "min 1.33ms, stddev 0.11ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 537.02,
+            "unit": "ms",
+            "extra": "min 533.37ms, stddev 26.5ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 262.01,
+            "unit": "ms",
+            "extra": "min 258.97ms, stddev 10.67ms\nmachine: {\"cpu_model\": \"Intel(R) Xeon(R) 6973P-C\", \"logical_cpus\": 4}"
           }
         ]
       }
