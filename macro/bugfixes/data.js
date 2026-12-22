@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797839261780,
+  "lastUpdate": 1797926093708,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (bugfixes)": [
@@ -21984,6 +21984,142 @@ window.BENCHMARK_DATA = {
             "value": 768.97,
             "unit": "ms",
             "extra": "min 756.21ms, stddev 6.2ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "09f124d037236f0604665ca8902b188806288988",
+          "message": "Merge pull request #13954 from yabirgb/fix/historical-processing-followup\n\nRetry historical balance processing after an early completion",
+          "timestamp": "2026-12-21T16:29:13Z",
+          "url": "https://github.com/rotki/rotki/commit/09f124d037236f0604665ca8902b188806288988"
+        },
+        "date": 1797926092893,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1740.75,
+            "unit": "ms",
+            "extra": "min 1690.9ms, stddev 1411.96ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 1305.17,
+            "unit": "ms",
+            "extra": "min 1012.28ms, stddev 361.59ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 4.72,
+            "unit": "ms",
+            "extra": "min 4.66ms, stddev 0.25ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/asset_search",
+            "value": 33.89,
+            "unit": "ms",
+            "extra": "min 33.63ms, stddev 0.66ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 1.89,
+            "unit": "ms",
+            "extra": "min 1.85ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.57,
+            "unit": "ms",
+            "extra": "min 1.54ms, stddev 0.09ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 89.95,
+            "unit": "ms",
+            "extra": "min 88.21ms, stddev 5.37ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 60.63,
+            "unit": "ms",
+            "extra": "min 59.64ms, stddev 29.33ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1689.12,
+            "unit": "ms",
+            "extra": "min 1687.74ms, stddev 45.78ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 1086.25,
+            "unit": "ms",
+            "extra": "min 1077.61ms, stddev 14.86ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 891.46,
+            "unit": "ms",
+            "extra": "min 887.74ms, stddev 3.03ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 891.83,
+            "unit": "ms",
+            "extra": "min 891.1ms, stddev 5.45ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 976.45,
+            "unit": "ms",
+            "extra": "min 972.85ms, stddev 2.58ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 879.85,
+            "unit": "ms",
+            "extra": "min 877.65ms, stddev 3.13ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/asset_search",
+            "value": 34.81,
+            "unit": "ms",
+            "extra": "min 32.98ms, stddev 1.26ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 1.9,
+            "unit": "ms",
+            "extra": "min 1.84ms, stddev 0.13ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.67,
+            "unit": "ms",
+            "extra": "min 1.57ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 1343.5,
+            "unit": "ms",
+            "extra": "min 1339.66ms, stddev 27.39ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 703.11,
+            "unit": "ms",
+            "extra": "min 655.21ms, stddev 94.18ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
