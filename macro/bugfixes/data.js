@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798011914407,
+  "lastUpdate": 1798098611634,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (bugfixes)": [
@@ -22256,6 +22256,142 @@ window.BENCHMARK_DATA = {
             "value": 440.15,
             "unit": "ms",
             "extra": "min 421.25ms, stddev 11.03ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "0a6e13a60f4d0fa54c981f83d5f7c2135d41fff0",
+          "message": "fix: discover Lido withdrawals from receipts\n\nThe old balance query looked for a previous redemption, so first\nrequests and transferred receipts could leave ETH out of balances.\nFind tracked accounts with withdrawal queue NFT activity, including\nthe recipient of a transfer between tracked accounts. Keep the queue\nas the source of current ownership and payouts.\n\nExisting decoded events are sufficient. No database migration or\nmarketplace access is required.\n\nFix #13992\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: codex-tui 0.178.0",
+          "timestamp": "2026-12-23T21:43:33Z",
+          "url": "https://github.com/rotki/rotki/commit/0a6e13a60f4d0fa54c981f83d5f7c2135d41fff0"
+        },
+        "date": 1798098611127,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 2101.33,
+            "unit": "ms",
+            "extra": "min 2049.71ms, stddev 1797.14ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 1316.15,
+            "unit": "ms",
+            "extra": "min 1308.76ms, stddev 447.03ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 6.28,
+            "unit": "ms",
+            "extra": "min 6.14ms, stddev 0.15ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/asset_search",
+            "value": 41.25,
+            "unit": "ms",
+            "extra": "min 40.99ms, stddev 0.7ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 2.59,
+            "unit": "ms",
+            "extra": "min 2.41ms, stddev 0.15ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 2.19,
+            "unit": "ms",
+            "extra": "min 2.09ms, stddev 0.05ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 124.94,
+            "unit": "ms",
+            "extra": "min 124.34ms, stddev 0.46ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 81.73,
+            "unit": "ms",
+            "extra": "min 80.72ms, stddev 0.94ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 2104.66,
+            "unit": "ms",
+            "extra": "min 2050.51ms, stddev 44.1ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 1418.48,
+            "unit": "ms",
+            "extra": "min 1385.81ms, stddev 17.64ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 1051.41,
+            "unit": "ms",
+            "extra": "min 1045.25ms, stddev 4.95ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 1048.6,
+            "unit": "ms",
+            "extra": "min 1044.04ms, stddev 3.39ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 1156.63,
+            "unit": "ms",
+            "extra": "min 1148.97ms, stddev 3.82ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 1035.76,
+            "unit": "ms",
+            "extra": "min 1029.84ms, stddev 4.42ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/asset_search",
+            "value": 44,
+            "unit": "ms",
+            "extra": "min 40.9ms, stddev 2.11ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 2.56,
+            "unit": "ms",
+            "extra": "min 2.46ms, stddev 0.07ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 2.22,
+            "unit": "ms",
+            "extra": "min 2.06ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 1636.77,
+            "unit": "ms",
+            "extra": "min 1628.8ms, stddev 11.92ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 796.36,
+            "unit": "ms",
+            "extra": "min 793.08ms, stddev 7.99ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
