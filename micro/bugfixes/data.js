@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798011919741,
+  "lastUpdate": 1798098616713,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -11776,6 +11776,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0000021608176138161467",
             "extra": "mean: 24.102782479552285 usec\nrounds: 6735"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "0a6e13a60f4d0fa54c981f83d5f7c2135d41fff0",
+          "message": "fix: discover Lido withdrawals from receipts\n\nThe old balance query looked for a previous redemption, so first\nrequests and transferred receipts could leave ETH out of balances.\nFind tracked accounts with withdrawal queue NFT activity, including\nthe recipient of a transfer between tracked accounts. Keep the queue\nas the source of current ownership and payouts.\n\nExisting decoded events are sufficient. No database migration or\nmarketplace access is required.\n\nFix #13992\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: codex-tui 0.178.0",
+          "timestamp": "2026-12-23T21:43:33Z",
+          "url": "https://github.com/rotki/rotki/commit/0a6e13a60f4d0fa54c981f83d5f7c2135d41fff0"
+        },
+        "date": 1798098616172,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 588.2094511720943,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00008808739308865093",
+            "extra": "mean: 1.7000746893939773 msec\nrounds: 396"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 390.6056663758003,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00031595471729504125",
+            "extra": "mean: 2.560126711111005 msec\nrounds: 315"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 1267.0170587704783,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00003088741736325728",
+            "extra": "mean: 789.255356175241 usec\nrounds: 1255"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 4723.2760027803315,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0004184798360992461",
+            "extra": "mean: 211.71746038371575 usec\nrounds: 1199"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 23.914151424795374,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0008008287782401521",
+            "extra": "mean: 41.81624437500009 msec\nrounds: 16"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 55883.91794245936,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000015976149393819003",
+            "extra": "mean: 17.89423570891443 usec\nrounds: 5388"
           }
         ]
       }
