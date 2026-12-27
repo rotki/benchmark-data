@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798271174163,
+  "lastUpdate": 1798357417423,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (bugfixes)": [
@@ -22664,6 +22664,142 @@ window.BENCHMARK_DATA = {
             "value": 418.03,
             "unit": "ms",
             "extra": "min 407.63ms, stddev 6.03ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "56ceb92522f0c4cd3edfa148484ddf02790fc118",
+          "message": "fix: explain rebases on cost basis shortfalls\n\nA verified token balance could hide the reason for a missing purchase\nin the PnL details. Compare the signed adjustment once with all open\nshortfalls for that wallet, asset and time, including those off page.\n\nExpose a comparison only for a complete and current measurement. Keep\nthe valuation provisional because the closing balance cannot establish\nthe acquisition time or cost. No income, lots or report totals change.\n\nFix #14042\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: Codex 0.178.0",
+          "timestamp": "2026-12-26T22:09:14Z",
+          "url": "https://github.com/rotki/rotki/commit/56ceb92522f0c4cd3edfa148484ddf02790fc118"
+        },
+        "date": 1798357417128,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1987.26,
+            "unit": "ms",
+            "extra": "min 1947.62ms, stddev 1673.28ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 1267.38,
+            "unit": "ms",
+            "extra": "min 1235.27ms, stddev 439.99ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 6.67,
+            "unit": "ms",
+            "extra": "min 6.63ms, stddev 0.16ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/asset_search",
+            "value": 42.22,
+            "unit": "ms",
+            "extra": "min 41.83ms, stddev 0.53ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 2.67,
+            "unit": "ms",
+            "extra": "min 2.46ms, stddev 0.25ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 2.32,
+            "unit": "ms",
+            "extra": "min 1.99ms, stddev 0.19ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 114.33,
+            "unit": "ms",
+            "extra": "min 112.5ms, stddev 2.77ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 73.86,
+            "unit": "ms",
+            "extra": "min 72.18ms, stddev 31.11ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1963.35,
+            "unit": "ms",
+            "extra": "min 1950.81ms, stddev 26.08ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 1316.85,
+            "unit": "ms",
+            "extra": "min 1297.57ms, stddev 16.94ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 1070.83,
+            "unit": "ms",
+            "extra": "min 1066.63ms, stddev 4.77ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 1077,
+            "unit": "ms",
+            "extra": "min 1071.64ms, stddev 3.27ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 1180.44,
+            "unit": "ms",
+            "extra": "min 1178.14ms, stddev 3.22ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 1062.75,
+            "unit": "ms",
+            "extra": "min 1058.18ms, stddev 3.17ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/asset_search",
+            "value": 42.35,
+            "unit": "ms",
+            "extra": "min 41.78ms, stddev 0.6ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 2.84,
+            "unit": "ms",
+            "extra": "min 2.55ms, stddev 0.18ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 2.25,
+            "unit": "ms",
+            "extra": "min 2.05ms, stddev 0.31ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 1626.76,
+            "unit": "ms",
+            "extra": "min 1622.62ms, stddev 5.76ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 793.16,
+            "unit": "ms",
+            "extra": "min 781.86ms, stddev 7.76ms\nmachine: {\"cpu_model\": \"INTEL(R) XEON(R) PLATINUM 8573C\", \"logical_cpus\": 4}"
           }
         ]
       }
