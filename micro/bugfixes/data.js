@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798447543963,
+  "lastUpdate": 1798534109904,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -12096,6 +12096,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 8.600714458409619e-7",
             "extra": "mean: 16.403170040456278 usec\nrounds: 8398"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "434871cdf4bad9ce6be2c45840aa006575c13818",
+          "message": "Merge pull request #14176 from yabirgb/t3/simplify-filtering-system\n\nSimplify history event filters and fix two query errors",
+          "timestamp": "2026-12-29T08:42:33Z",
+          "url": "https://github.com/rotki/rotki/commit/434871cdf4bad9ce6be2c45840aa006575c13818"
+        },
+        "date": 1798534109603,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 445.2820328089639,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000025052590168713812",
+            "extra": "mean: 2.2457676850146404 msec\nrounds: 327"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 311.08870347402063,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000030864064966367174",
+            "extra": "mean: 3.2145172384361786 msec\nrounds: 281"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 1020.3225082319774,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000010958310005493482",
+            "extra": "mean: 980.0822699999117 usec\nrounds: 1000"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 3214.2855697495283,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0007148815564126681",
+            "extra": "mean: 311.11112510078704 usec\nrounds: 1247"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 15.210782370963953,
+            "unit": "iter/sec",
+            "range": "stddev: 0.015757068087030684",
+            "extra": "mean: 65.74283791666839 msec\nrounds: 12"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 41253.652372,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000018587864591188032",
+            "extra": "mean: 24.240277951213066 usec\nrounds: 7048"
           }
         ]
       }
