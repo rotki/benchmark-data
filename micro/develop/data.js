@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798534107037,
+  "lastUpdate": 1798619375232,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (develop)": [
@@ -13356,6 +13356,140 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0013922041083523117",
             "extra": "mean: 50.4138446000006 msec\nrounds: 20"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "0f49e0e3d22014d633674b7b2253a10b21464549",
+          "message": "fix: close the session after a failed resume\n\nA settings failure can end the local unlock before idle logout\nstarts, leaving Core logged in behind the login form. A retry then\ninherits the previous deadline and can get stuck in the ready phase.\n\nReconcile the previous profile on recovery errors even if its idle\ndeadline is still ahead. Reset an expired unlock before returning to\nlogin and keep the native fallback available if cleanup fails.\nNormal startup and successful recovery keep their existing behavior.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: Codex 0.178.0",
+          "timestamp": "2026-12-29T21:30:02Z",
+          "url": "https://github.com/rotki/rotki/commit/0f49e0e3d22014d633674b7b2253a10b21464549"
+        },
+        "date": 1798619374608,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 154.50444153200058,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0002382470425060392",
+            "extra": "mean: 6.472305844960984 msec\nrounds: 129"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 140.73960974913385,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0003901628307364344",
+            "extra": "mean: 7.105320256198552 msec\nrounds: 121"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_export_missing_prices",
+            "value": 14.571288266277834,
+            "unit": "iter/sec",
+            "range": "stddev: 0.001286860642129785",
+            "extra": "mean: 68.62811178571552 msec\nrounds: 14"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 1324.5360391883976,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00001846260307453196",
+            "extra": "mean: 754.9813447225979 usec\nrounds: 1317"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 2811.3461668992927,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00019166439085841063",
+            "extra": "mean: 355.7014827181265 usec\nrounds: 1707"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 15.79925576847343,
+            "unit": "iter/sec",
+            "range": "stddev: 0.005745347439211279",
+            "extra": "mean: 63.29412059999981 msec\nrounds: 10"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bulk_transaction_decoding[read-ethereum_accounts0-True]",
+            "value": 424.0325522858251,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0001200371306190137",
+            "extra": "mean: 2.358309508572672 msec\nrounds: 350"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bulk_transaction_decoding[redecode-ethereum_accounts0-True]",
+            "value": 4.532021653872539,
+            "unit": "iter/sec",
+            "range": "stddev: 0.04122628373624251",
+            "extra": "mean: 220.65207900000132 msec\nrounds: 5"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 30653.798560450316,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000004696430726991777",
+            "extra": "mean: 32.62238440133175 usec\nrounds: 7911"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[fifo]",
+            "value": 13.328259912156517,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0013322630222447245",
+            "extra": "mean: 75.02854885714783 msec\nrounds: 14"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[lifo]",
+            "value": 13.607665926031645,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0016198547404235048",
+            "extra": "mean: 73.4879887142869 msec\nrounds: 14"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[hifo]",
+            "value": 13.100824038182715,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0015533592715301762",
+            "extra": "mean: 76.33107635714153 msec\nrounds: 14"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_hard_asset_reset",
+            "value": 2.33993128625176,
+            "unit": "iter/sec",
+            "range": "stddev: 0.010351691180979918",
+            "extra": "mean: 427.3629767999978 msec\nrounds: 5"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_events_db_deserialization",
+            "value": 122.1050455109791,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0005144523124203311",
+            "extra": "mean: 8.189669770116788 msec\nrounds: 87"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_cost_basis_replay_boundary",
+            "value": 46898.26856348815,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000024747288932942816",
+            "extra": "mean: 21.3227488056677 usec\nrounds: 5024"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_historical_balances_processing",
+            "value": 20.859042472561427,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0014894851257776674",
+            "extra": "mean: 47.940839149995895 msec\nrounds: 20"
           }
         ]
       }
