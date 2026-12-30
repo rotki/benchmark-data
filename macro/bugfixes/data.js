@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798534104299,
+  "lastUpdate": 1798619372592,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (bugfixes)": [
@@ -23072,6 +23072,142 @@ window.BENCHMARK_DATA = {
             "value": 788.1,
             "unit": "ms",
             "extra": "min 785.52ms, stddev 5.23ms\nmachine: {\"cpu_model\": \"AMD EPYC 7763 64-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "0f49e0e3d22014d633674b7b2253a10b21464549",
+          "message": "fix: close the session after a failed resume\n\nA settings failure can end the local unlock before idle logout\nstarts, leaving Core logged in behind the login form. A retry then\ninherits the previous deadline and can get stuck in the ready phase.\n\nReconcile the previous profile on recovery errors even if its idle\ndeadline is still ahead. Reset an expired unlock before returning to\nlogin and keep the native fallback available if cleanup fails.\nNormal startup and successful recovery keep their existing behavior.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: Codex 0.178.0",
+          "timestamp": "2026-12-29T21:30:02Z",
+          "url": "https://github.com/rotki/rotki/commit/0f49e0e3d22014d633674b7b2253a10b21464549"
+        },
+        "date": 1798619372087,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1280.2,
+            "unit": "ms",
+            "extra": "min 1223.49ms, stddev 1068.7ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 799.77,
+            "unit": "ms",
+            "extra": "min 774.43ms, stddev 280.09ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 3.56,
+            "unit": "ms",
+            "extra": "min 3.43ms, stddev 0.11ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/asset_search",
+            "value": 24.53,
+            "unit": "ms",
+            "extra": "min 24.16ms, stddev 0.46ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 1.37,
+            "unit": "ms",
+            "extra": "min 1.32ms, stddev 0.13ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.1,
+            "unit": "ms",
+            "extra": "min 1.06ms, stddev 0.04ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 62.96,
+            "unit": "ms",
+            "extra": "min 61.17ms, stddev 0.86ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 39.78,
+            "unit": "ms",
+            "extra": "min 39.66ms, stddev 0.3ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1225.03,
+            "unit": "ms",
+            "extra": "min 1170.15ms, stddev 37.5ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 822.08,
+            "unit": "ms",
+            "extra": "min 807.0ms, stddev 30.53ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 619.19,
+            "unit": "ms",
+            "extra": "min 600.69ms, stddev 14.0ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 613.06,
+            "unit": "ms",
+            "extra": "min 598.84ms, stddev 10.42ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 677.97,
+            "unit": "ms",
+            "extra": "min 657.0ms, stddev 13.13ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 597.47,
+            "unit": "ms",
+            "extra": "min 585.22ms, stddev 12.72ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/asset_search",
+            "value": 25.02,
+            "unit": "ms",
+            "extra": "min 23.58ms, stddev 1.15ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 1.45,
+            "unit": "ms",
+            "extra": "min 1.37ms, stddev 0.1ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.16,
+            "unit": "ms",
+            "extra": "min 1.13ms, stddev 0.04ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 899.03,
+            "unit": "ms",
+            "extra": "min 890.3ms, stddev 24.15ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 436.68,
+            "unit": "ms",
+            "extra": "min 431.46ms, stddev 9.43ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V45 96-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
