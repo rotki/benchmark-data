@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798619375232,
+  "lastUpdate": 1798705771176,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (develop)": [
@@ -13490,6 +13490,140 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0014894851257776674",
             "extra": "mean: 47.940839149995895 msec\nrounds: 20"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yabir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "yabirgb@gmail.com"
+          },
+          "id": "701b98769bbda78256bfe7fe7446a19bcd078dc4",
+          "message": "Isolate Bitcoin balance tests and verify fallback\n\nInitialize the price fixture in both tests so holding price lookups\nwork even when no earlier test has initialized the Inquirer cache.\n\nPatch the request helper used by the explorer callbacks and verify\nthe fallback order and the error when all three providers fail.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: Codex 0.180.0",
+          "timestamp": "2026-12-30T17:26:49Z",
+          "url": "https://github.com/rotki/rotki/commit/701b98769bbda78256bfe7fe7446a19bcd078dc4"
+        },
+        "date": 1798705770834,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 205.23411885035858,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00006991538630757104",
+            "extra": "mean: 4.872484193181961 msec\nrounds: 176"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 189.3969672977794,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000056281368781501646",
+            "extra": "mean: 5.279915588235105 msec\nrounds: 153"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_export_missing_prices",
+            "value": 21.237128349058843,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0005423762446875743",
+            "extra": "mean: 47.08734550000102 msec\nrounds: 20"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 1854.7113088452834,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000013663908284346609",
+            "extra": "mean: 539.1674678592356 usec\nrounds: 1789"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 3184.6946729493184,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0008016552543257122",
+            "extra": "mean: 314.00184403671847 usec\nrounds: 1853"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 18.2431863726695,
+            "unit": "iter/sec",
+            "range": "stddev: 0.02165511230365182",
+            "extra": "mean: 54.814985692308724 msec\nrounds: 13"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bulk_transaction_decoding[read-ethereum_accounts0-True]",
+            "value": 590.9049329240291,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00005965788762833842",
+            "extra": "mean: 1.6923196004670467 msec\nrounds: 428"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bulk_transaction_decoding[redecode-ethereum_accounts0-True]",
+            "value": 5.154207381977085,
+            "unit": "iter/sec",
+            "range": "stddev: 0.036481415027987754",
+            "extra": "mean: 194.0162523333342 msec\nrounds: 6"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 50671.61192216168,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000018419146434335116",
+            "extra": "mean: 19.734915903921365 usec\nrounds: 8740"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[fifo]",
+            "value": 25.492896200020123,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0012903625733625508",
+            "extra": "mean: 39.226614040001095 msec\nrounds: 25"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[lifo]",
+            "value": 25.98468086132206,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0011787743887303609",
+            "extra": "mean: 38.484213269230096 msec\nrounds: 26"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_bucket_lots_spend_and_basis_remaining[hifo]",
+            "value": 24.201548536856645,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0010668759943940093",
+            "extra": "mean: 41.3196700400016 msec\nrounds: 25"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_hard_asset_reset",
+            "value": 2.939461649180389,
+            "unit": "iter/sec",
+            "range": "stddev: 0.010035558803279436",
+            "extra": "mean: 340.1983490000049 msec\nrounds: 5"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_events_db_deserialization",
+            "value": 154.72664318619485,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00014337197096214103",
+            "extra": "mean: 6.463011020000096 msec\nrounds: 100"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_cost_basis_replay_boundary",
+            "value": 62229.377394317075,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00000115409271181673",
+            "extra": "mean: 16.06958066868466 usec\nrounds: 5504"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_historical_balances_processing",
+            "value": 12.934562054504374,
+            "unit": "iter/sec",
+            "range": "stddev: 0.057125581682540824",
+            "extra": "mean: 77.31224264000161 msec\nrounds: 25"
           }
         ]
       }
