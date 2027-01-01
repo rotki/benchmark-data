@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798705764677,
+  "lastUpdate": 1798793544083,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (develop)": [
@@ -26876,6 +26876,130 @@ window.BENCHMARK_DATA = {
             "value": 362.03,
             "unit": "ms",
             "extra": "min 357.02ms, stddev 117.36ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yabir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "yabirgb@gmail.com"
+          },
+          "id": "701b98769bbda78256bfe7fe7446a19bcd078dc4",
+          "message": "Isolate Bitcoin balance tests and verify fallback\n\nInitialize the price fixture in both tests so holding price lookups\nwork even when no earlier test has initialized the Inquirer cache.\n\nPatch the request helper used by the explorer callbacks and verify\nthe fallback order and the error when all three providers fail.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: Codex 0.180.0",
+          "timestamp": "2026-12-30T17:26:49Z",
+          "url": "https://github.com/rotki/rotki/commit/701b98769bbda78256bfe7fe7446a19bcd078dc4"
+        },
+        "date": 1798793543562,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1941.21,
+            "unit": "ms",
+            "extra": "min 1789.19ms, stddev 857.29ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 669.07,
+            "unit": "ms",
+            "extra": "min 658.21ms, stddev 398.0ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 3.71,
+            "unit": "ms",
+            "extra": "min 3.54ms, stddev 0.21ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 1.56,
+            "unit": "ms",
+            "extra": "min 1.41ms, stddev 0.13ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats",
+            "value": 1.56,
+            "unit": "ms",
+            "extra": "min 1.42ms, stddev 0.1ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 90.79,
+            "unit": "ms",
+            "extra": "min 89.16ms, stddev 2.03ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 39.88,
+            "unit": "ms",
+            "extra": "min 38.85ms, stddev 0.84ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1788.49,
+            "unit": "ms",
+            "extra": "min 1762.06ms, stddev 11.69ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 728.18,
+            "unit": "ms",
+            "extra": "min 725.05ms, stddev 34.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 10.93,
+            "unit": "ms",
+            "extra": "min 10.59ms, stddev 1.52ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 11.82,
+            "unit": "ms",
+            "extra": "min 11.65ms, stddev 1.34ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 19.25,
+            "unit": "ms",
+            "extra": "min 18.68ms, stddev 1.38ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 39.56,
+            "unit": "ms",
+            "extra": "min 33.74ms, stddev 4.67ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 1.62,
+            "unit": "ms",
+            "extra": "min 1.51ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats",
+            "value": 1.61,
+            "unit": "ms",
+            "extra": "min 1.47ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 626.68,
+            "unit": "ms",
+            "extra": "min 625.01ms, stddev 4.85ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 322.79,
+            "unit": "ms",
+            "extra": "min 321.38ms, stddev 6.53ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
