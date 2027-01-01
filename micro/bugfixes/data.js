@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798705774985,
+  "lastUpdate": 1798793552799,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -12288,6 +12288,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0000029133543468806103",
             "extra": "mean: 27.03070351156627 usec\nrounds: 5781"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Yabir Benchakhtir",
+            "username": "yabirgb",
+            "email": "git@yabirgb.com"
+          },
+          "committer": {
+            "name": "Yábir Benchakhtir",
+            "username": "yabirgb",
+            "email": "yabirgb@gmail.com"
+          },
+          "id": "701b98769bbda78256bfe7fe7446a19bcd078dc4",
+          "message": "Isolate Bitcoin balance tests and verify fallback\n\nInitialize the price fixture in both tests so holding price lookups\nwork even when no earlier test has initialized the Inquirer cache.\n\nPatch the request helper used by the explorer callbacks and verify\nthe fallback order and the error when all three providers fail.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: Codex 0.180.0",
+          "timestamp": "2026-12-30T17:26:49Z",
+          "url": "https://github.com/rotki/rotki/commit/701b98769bbda78256bfe7fe7446a19bcd078dc4"
+        },
+        "date": 1798793552369,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 352.27307030279377,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00014771963722127202",
+            "extra": "mean: 2.8387069131922495 msec\nrounds: 288"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 239.4854947054501,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00005987082546061571",
+            "extra": "mean: 4.175618240386241 msec\nrounds: 208"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 755.9997130629889,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000039200475768000535",
+            "extra": "mean: 1.3227518247968981 msec\nrounds: 742"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 2950.5138766493446,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00022128824784887607",
+            "extra": "mean: 338.9240118184489 usec\nrounds: 1100"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 15.300989287142285,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0009786112686191678",
+            "extra": "mean: 65.3552513000136 msec\nrounds: 10"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 32043.797712889576,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000024497339066248295",
+            "extra": "mean: 31.20728725602182 usec\nrounds: 6301"
           }
         ]
       }
