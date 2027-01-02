@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798793544083,
+  "lastUpdate": 1798877857824,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend macro benchmarks (develop)": [
@@ -27000,6 +27000,130 @@ window.BENCHMARK_DATA = {
             "value": 322.79,
             "unit": "ms",
             "extra": "min 321.38ms, stddev 6.53ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "d3aaf28eb08259f4cf7863ae30875d642773992f",
+          "message": "fix: reject stale historical balance writes\n\nIgnoring a token during replay could leave a stale balance metric or\nrestore a processing stop after its issue was removed. Check the pass's\naccounting revision under the writer lock before flushing metrics,\nresolving issues and finalizing stops, including on an empty replay.\n\nExercise both commit boundaries and verify a fresh pass succeeds.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: Codex 0.180.0",
+          "timestamp": "2027-01-01T22:44:01Z",
+          "url": "https://github.com/rotki/rotki/commit/d3aaf28eb08259f4cf7863ae30875d642773992f"
+        },
+        "date": 1798877857277,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "small/boot_to_ping",
+            "value": 1787.21,
+            "unit": "ms",
+            "extra": "min 1786.49ms, stddev 839.02ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/user_unlock",
+            "value": 664.94,
+            "unit": "ms",
+            "extra": "min 655.85ms, stddev 401.3ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/history_events_p1",
+            "value": 3.77,
+            "unit": "ms",
+            "extra": "min 3.62ms, stddev 0.14ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/manual_balances",
+            "value": 1.58,
+            "unit": "ms",
+            "extra": "min 1.41ms, stddev 0.09ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/netvalue_stats_populated",
+            "value": 1.59,
+            "unit": "ms",
+            "extra": "min 1.43ms, stddev 0.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/blockchain_balances_eth",
+            "value": 89.58,
+            "unit": "ms",
+            "extra": "min 88.25ms, stddev 1.08ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "small/redecode_transactions",
+            "value": 37.94,
+            "unit": "ms",
+            "extra": "min 37.76ms, stddev 1.04ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/boot_to_ping",
+            "value": 1788.49,
+            "unit": "ms",
+            "extra": "min 1763.22ms, stddev 12.57ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/user_unlock",
+            "value": 720.5,
+            "unit": "ms",
+            "extra": "min 716.89ms, stddev 5.05ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_p1",
+            "value": 10.92,
+            "unit": "ms",
+            "extra": "min 10.22ms, stddev 0.83ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_deep",
+            "value": 11.76,
+            "unit": "ms",
+            "extra": "min 11.52ms, stddev 0.26ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_filtered",
+            "value": 19.41,
+            "unit": "ms",
+            "extra": "min 18.57ms, stddev 1.76ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/history_events_by_location",
+            "value": 33.51,
+            "unit": "ms",
+            "extra": "min 32.95ms, stddev 0.76ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/manual_balances",
+            "value": 1.58,
+            "unit": "ms",
+            "extra": "min 1.49ms, stddev 0.06ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/netvalue_stats_populated",
+            "value": 1.59,
+            "unit": "ms",
+            "extra": "min 1.46ms, stddev 0.07ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/blockchain_balances_eth",
+            "value": 622.94,
+            "unit": "ms",
+            "extra": "min 619.58ms, stddev 3.61ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
+          },
+          {
+            "name": "whale/redecode_transactions",
+            "value": 320.09,
+            "unit": "ms",
+            "extra": "min 317.93ms, stddev 2.63ms\nmachine: {\"cpu_model\": \"AMD EPYC 9V74 80-Core Processor\", \"logical_cpus\": 4}"
           }
         ]
       }
