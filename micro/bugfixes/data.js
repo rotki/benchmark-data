@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798793552799,
+  "lastUpdate": 1798877866879,
   "repoUrl": "https://github.com/rotki/rotki",
   "entries": {
     "rotki backend micro benchmarks (bugfixes)": [
@@ -12352,6 +12352,70 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0000024497339066248295",
             "extra": "mean: 31.20728725602182 usec\nrounds: 6301"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "committer": {
+            "name": "Lefteris Karapetsas",
+            "username": "LefterisJP",
+            "email": "lefteris@refu.co"
+          },
+          "id": "d3aaf28eb08259f4cf7863ae30875d642773992f",
+          "message": "fix: reject stale historical balance writes\n\nIgnoring a token during replay could leave a stale balance metric or\nrestore a processing stop after its issue was removed. Check the pass's\naccounting revision under the writer lock before flushing metrics,\nresolving issues and finalizing stops, including on an empty replay.\n\nExercise both commit boundaries and verify a fresh pass succeeds.\n\nLLM-Model: openai/gpt-6.3-astra\nHarness: Codex 0.180.0",
+          "timestamp": "2027-01-01T22:44:01Z",
+          "url": "https://github.com/rotki/rotki/commit/d3aaf28eb08259f4cf7863ae30875d642773992f"
+        },
+        "date": 1798877866387,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_db_serialization",
+            "value": 456.49214067806184,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00005379241220224296",
+            "extra": "mean: 2.190618218562592 msec\nrounds: 334"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_history_event_api_serialization",
+            "value": 313.6677207257933,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000029527360236206432",
+            "extra": "mean: 3.1880870549449836 msec\nrounds: 273"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_fval_arithmetic",
+            "value": 974.6375091944549,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00004909083441904159",
+            "extra": "mean: 1.0260224858640083 msec\nrounds: 955"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_redecode_delete_customized_lookup",
+            "value": 1848.5376407134981,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00552946438187938",
+            "extra": "mean: 540.9681566527476 usec\nrounds: 932"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_transaction_decoding[ethereum_accounts0]",
+            "value": 6.785998257525342,
+            "unit": "iter/sec",
+            "range": "stddev: 0.05819915473731683",
+            "extra": "mean: 147.3622541666657 msec\nrounds: 6"
+          },
+          {
+            "name": "rotkehlchen/tests/benchmarks/test_hot_paths.py::test_events_filter_query_construction",
+            "value": 41675.72846918024,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000018870004151819416",
+            "extra": "mean: 23.9947815366806 usec\nrounds: 6976"
           }
         ]
       }
